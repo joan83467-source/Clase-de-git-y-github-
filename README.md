@@ -14,4 +14,4 @@ Este proyecto es referente a un proyecto estructurado completo en con html y css
 ---
 
 ## Descripción del repositorio
-Sitio web de **turismo** hecho para practicar **HTML**, **CSS** e **imágenes** con control de versiones en **Git/GitHub**. Incluye dos páginas: `index.html` y `destinos.html` , una hoja de esttilos `style.css` y una carpeta `images/`. 
+Sitio web de **turismo** hecho para practicar **HTML**, **CSS** e **imágenes** con control de versiones en **Git/GitHub**. Incluye dos páginas: `index.html` y `destinos.html` , una hoja de esttilos `style.css` y una carpeta `images/`.
